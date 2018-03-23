@@ -10,7 +10,7 @@ To add any web service to the existing source code and deploy it to the cloud.
 ### STEPS 
 
 
-1 . Create a Heroku account on www.heroku.com
+1. Create a Heroku account on www.heroku.com
 
 
 
